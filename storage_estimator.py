@@ -22,3 +22,6 @@ print("Ideal transfer time (minutes):", transfer_minutes)
 number_of_backup_copies = int(input("Enter number of backup copies: "))
 total_with_backups_mb = total_mb * (1 + number_of_backup_copies)   # original + copies
 print("Total storage with backups (MB):", total_with_backups_mb)
+
+#New Feature
+print("Total storage with backups (GB):", total_with_backups_mb / 1024)
